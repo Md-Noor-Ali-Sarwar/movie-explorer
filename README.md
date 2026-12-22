@@ -153,3 +153,8 @@ own machine so you can explain the method:
 - **"TMDB request failed (401)":** the key is wrong, or you pasted the Read Access Token. Use the v3 API Key
   and restart the dev server after editing `.env`.
 - **Fonts look different offline:** the Google Fonts links need internet. The app falls back to system fonts.
+## UI & Data Source Comparison
+
+| Fallback / Local Dataset View | TMDB / Updated Dataset View |
+| --- | --- |
+| ![Fallback View](docs/screenshots/fallback-view.png) | ![TMDB View](docs/screenshots/tmdb-view.png) |
